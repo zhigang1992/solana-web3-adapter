@@ -4,6 +4,8 @@
     "module": "commonjs",
     "strict": false,
     "outDir": "./dist",
+    "declaration": true,
+    "declarationMap": true,
     "esModuleInterop": true,
     "skipLibCheck": true,
     "forceConsistentCasingInFileNames": true

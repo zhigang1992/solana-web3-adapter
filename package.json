@@ -1,6 +1,6 @@
 {
-  "name": "solana_fireblocks_web3_provider",
-  "version": "1.0.1",
+  "name": "fireblocks-solana-adapter",
+  "version": "1.0.2",
   "description": "Solana Web3.js Fireblocks compatible provider",
   "main": "dist/index.js",
   "types": "dist/index.d.ts",
